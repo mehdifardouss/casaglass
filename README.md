@@ -1,4 +1,4 @@
-# PlombExpress
+# Plombier
 
 Site vitrine monopage en React et Vite. Les coordonnées de l’entreprise ne sont pas codées en dur : les canaux disponibles s’affichent uniquement après configuration.
 
@@ -54,4 +54,4 @@ Aucun `vercel.json` n’est nécessaire : le site ne comporte pas de routes côt
 
 ## SEO à finaliser avant publication
 
-Le titre et les métadonnées générales sont définis dans `index.html`. Une URL canonique, un sitemap absolu et des données structurées locales nécessitent le domaine, la zone d’intervention et les coordonnées réels de PlombExpress ; ils ne sont volontairement pas inventés.
+Le titre et les métadonnées générales sont définis dans `index.html`. Une URL canonique, un sitemap absolu et des données structurées locales nécessitent le domaine, la zone d’intervention et les coordonnées réels de l’entreprise ; ils ne sont volontairement pas inventés.

@@ -16,7 +16,7 @@ export default function ContactPage() {
     if (!contactEmail || !/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(contactEmail)) {
       setStatus({
         type: 'error',
-        message: 'Le formulaire ne peut pas préparer l’e-mail : une adresse de contact valide doit être configurée pour PlombExpress.',
+        message: 'Le formulaire ne peut pas préparer l’e-mail : une adresse de contact valide doit être configurée pour Plombier.',
       })
       return
     }
@@ -62,7 +62,7 @@ export default function ContactPage() {
           )}
           {whatsappNumber && (
             <a
-              href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Bonjour PlombExpress, je souhaite vous parler d’une demande de plomberie.')}`}
+              href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Bonjour Plombier, je souhaite vous parler d’une demande de plomberie.')}`}
               className="contact-method"
               target="_blank"
               rel="noopener noreferrer"

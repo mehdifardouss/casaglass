@@ -8,7 +8,7 @@ export default function Hero() {
         <h1 id="hero-title">La plomberie,<br /><span>en toute simplicité.</span></h1>
         <p className="hero-lede">
           Une demande de réparation, d’installation ou de conseil ? Décrivez votre besoin
-          et préparez une demande de devis auprès de PlombExpress.
+          et préparez une demande de devis auprès de Plombier.
         </p>
         <div className="hero-actions">
           <a className="button" href="#contact">Parler de votre projet <ArrowDown size={17} /></a>

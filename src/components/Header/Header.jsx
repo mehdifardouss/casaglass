@@ -29,9 +29,9 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a className="brand" href="#top" aria-label="PlombExpress, accueil" onClick={closeMenu}>
+        <a className="brand" href="#top" aria-label="Plombier, accueil" onClick={closeMenu}>
           <span className="brand-mark" aria-hidden="true"><Wrench size={20} /></span>
-          <span className="brand-name">Plomb<span>Express</span></span>
+          <span className="brand-name">Plombier</span>
         </a>
 
         <nav className="desktop-nav" aria-label="Navigation principale">

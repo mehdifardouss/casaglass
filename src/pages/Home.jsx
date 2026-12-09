@@ -18,7 +18,7 @@ const questions = [
   },
   {
     question: 'Le devis peut-il être confirmé sans visite ?',
-    answer: 'Cela dépend du problème et des informations disponibles. Les détails et les conditions d’intervention seront à confirmer directement avec PlombExpress.'
+    answer: 'Cela dépend du problème et des informations disponibles. Les détails et les conditions d’intervention seront à confirmer directement avec Plombier.'
   },
   {
     question: 'Proposez-vous des interventions d’urgence ?',
@@ -65,7 +65,7 @@ function FAQSection() {
 function ProcessSection() {
   const steps = [
     { number: '01', title: 'Décrivez', text: 'Expliquez votre besoin et les équipements concernés.' },
-    { number: '02', title: 'Échangez', text: 'Précisez les informations utiles avec l’équipe PlombExpress.' },
+    { number: '02', title: 'Échangez', text: 'Précisez les informations utiles avec l’équipe Plombier.' },
     { number: '03', title: 'Convenez', text: 'Confirmez ensemble la suite, les disponibilités et les conditions.' },
   ]
 
